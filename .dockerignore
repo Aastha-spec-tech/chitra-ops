@@ -1,0 +1,10 @@
+.git
+.next
+node_modules
+.env*
+.vscode
+.claude
+neuroflix-app
+*.tsbuildinfo
+npm-debug.log*
+README.md
